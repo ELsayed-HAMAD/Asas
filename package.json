@@ -19,9 +19,9 @@
     "lint": "turbo run lint"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "prisma": "6.19.3",
-    "turbo": "^2.11.10",
+    "turbo": "^2.11.13",
     "typescript": "^7.0.2"
   }
 }
